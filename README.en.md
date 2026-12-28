@@ -1,8 +1,12 @@
 # FastAPI Request and Response Examples
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/fastapi-exercises.html)
+
+## Why does FastAPI return 422 when I pass a string to an integer path parameter?
 
 Learn path parameters, query strings, body validation, redirects and response filtering in a single Python module.
+
+FastAPI validates the integer path parameter before calling the handler. A letter fails conversion. Inspect loc in the 422 response to identify the field.
 
 ## Quick start
 

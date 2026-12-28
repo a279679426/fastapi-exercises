@@ -1,8 +1,12 @@
 # FastAPI 接口练习
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/fastapi-exercises.html)
+
+## FastAPI 路径参数传字母为什么返回 422？
 
 在一个 Python 文件里练习路径参数、查询参数、请求体校验、重定向和响应模型。
+
+路径参数声明为整数时，字母无法转换，FastAPI 会在调用处理函数之前返回 422。检查响应中 loc 指向的具体字段。
 
 ## 快速开始
 
