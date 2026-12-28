@@ -1,17 +1,34 @@
-# FastAPI 练习 / fastapi-exercises
+# FastAPI 接口练习
 
-简体中文 · [English](README.en.md)
+**简体中文** · [English](README.en.md)
 
-**用一个 Python 示例演示 FastAPI 的基本结构。**
+在一个 Python 文件里练习路径参数、查询参数、请求体校验、重定向和响应模型。
 
-Small FastAPI exercises.
+## 快速开始
 
-适合查看路由、应用对象和本地调试入口。
+使用 Python 3.10+ 和 Pydantic 2。EmailStr 需要 email-validator，下面一并安装。
 
-## 项目入口
+```sh
+python -m pip install fastapi uvicorn "pydantic>=2" email-validator
+python -m uvicorn main:app --host 127.0.0.1
+```
+
+打开 http://127.0.0.1:8000/items/7?skip=2&limit=5。将 7 换成字母，比较成功响应与 422 校验错误。
+
+## 请求与响应
+
+```http
+GET /items/7?skip=2&limit=5
+```
+
+```json
+{"item_id":7,"skip":2,"limit":5}
+```
+
+## 使用说明
+
+在 /docs 中使用虚构数据测试 `POST /users/`，检查返回模型是否去掉密码字段。示例接口会回显部分请求信息，仅在本机练习。
+
+## 相关文件
 
 [main.py](main.py)
-
-## 当前范围
-
-学习示例。
